@@ -21,11 +21,5 @@ Kaggle "Give Me Some Credit": `cs-training.csv` (financial and credit history).
     pip install -r requirements.txt
     python credit_risk_model.py
 
-## Results
-| Model | ROC-AUC | Gini | KS |
-|---|---|---|---|
-| Logistic Regression | _add_ | _add_ | _add_ |
-| LightGBM | _add_ | _add_ | _add_ |
-
 ## Limitations
 Risk band cut-offs are illustrative. Age is used as a feature; a real lender would need to check fairness and regulatory rules.
